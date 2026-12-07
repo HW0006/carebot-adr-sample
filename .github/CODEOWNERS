@@ -1,0 +1,5 @@
+# A human must approve any change to decisions or rules.
+/docs/adr/            @HW0006
+/docs/CONSTRAINTS.md  @HW0006
+/AGENTS.md            @HW0006
+/config/safety_limits.yaml @HW0006
